@@ -2,10 +2,10 @@
  "format": 1,
  "plugins": {
   "air_quality": {
-   "likes": 10,
+   "likes": 11,
    "rating": 4.5,
-   "ratings": 36,
-   "homes": 39
+   "ratings": 37,
+   "homes": 40
   },
   "av_wall_panel_controls": {
    "likes": 3,
@@ -22,7 +22,7 @@
   "buienradar": {
    "likes": 8,
    "rating": 4.1,
-   "ratings": 40,
+   "ratings": 41,
    "homes": 39
   },
   "cinema": {
@@ -33,9 +33,9 @@
   },
   "code_lock": {
    "likes": 0,
-   "rating": 4.5,
-   "ratings": 6,
-   "homes": 13
+   "rating": 4.6,
+   "ratings": 7,
+   "homes": 15
   },
   "countdown": {
    "likes": 0,
@@ -59,12 +59,12 @@
    "likes": 38,
    "rating": 4.7,
    "ratings": 139,
-   "homes": 111
+   "homes": 112
   },
   "dwd_rain": {
    "likes": 6,
    "rating": 4.2,
-   "ratings": 40,
+   "ratings": 41,
    "homes": 36
   },
   "electricity_price": {
@@ -86,15 +86,15 @@
    "homes": 0
   },
   "flip_clock": {
-   "likes": 43,
+   "likes": 44,
    "rating": 4.6,
-   "ratings": 187,
-   "homes": 103
+   "ratings": 188,
+   "homes": 104
   },
   "guition_relays": {
-   "likes": 9,
+   "likes": 10,
    "rating": 5,
-   "ratings": 46,
+   "ratings": 47,
    "homes": 30
   },
   "ha_task_list": {
@@ -118,7 +118,7 @@
   "ora": {
    "likes": 20,
    "rating": 4.7,
-   "ratings": 50,
+   "ratings": 52,
    "homes": 78
   },
   "ov_departures": {
@@ -142,7 +142,7 @@
   "picture_frame": {
    "likes": 5,
    "rating": 4.7,
-   "ratings": 18,
+   "ratings": 19,
    "homes": 33
   },
   "plane_radar": {
@@ -169,6 +169,12 @@
    "ratings": 0,
    "homes": 1
   },
+  "pv_overview": {
+   "likes": 1,
+   "rating": null,
+   "ratings": 0,
+   "homes": 0
+  },
   "radio": {
    "likes": 1,
    "rating": null,
@@ -184,8 +190,8 @@
   "screen_camera": {
    "likes": 26,
    "rating": 4.7,
-   "ratings": 103,
-   "homes": 98
+   "ratings": 104,
+   "homes": 100
   },
   "select_buttons": {
    "likes": 4,
@@ -194,10 +200,10 @@
    "homes": 26
   },
   "status_tile": {
-   "likes": 15,
+   "likes": 16,
    "rating": 4.7,
-   "ratings": 76,
-   "homes": 76
+   "ratings": 77,
+   "homes": 79
   },
   "sweden_public_transport": {
    "likes": 1,
@@ -214,7 +220,7 @@
   "tankerkoenig": {
    "likes": 5,
    "rating": 4.2,
-   "ratings": 9,
+   "ratings": 10,
    "homes": 10
   },
   "tap_sound": {
@@ -262,13 +268,13 @@
   "waste_collection": {
    "likes": 22,
    "rating": 4.6,
-   "ratings": 87,
+   "ratings": 88,
    "homes": 62
   },
   "waste_overview": {
    "likes": 10,
    "rating": 4.6,
-   "ratings": 51,
+   "ratings": 52,
    "homes": 34
   },
   "waze_traveltime": {
