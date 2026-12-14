@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-13T16:11:02Z",
+ "generated": "2026-12-14T06:31:16Z",
  "plugin_api": "0.32",
  "blocked": [],
  "featured": [
@@ -81,6 +81,11 @@
   "energy_flow": {
    "repo": "https://github.com/hflocki/tessera-energy",
    "repo_id": 1427455521,
+   "path": "."
+  },
+  "energy_flow_plus": {
+   "repo": "https://github.com/hahahngit/tess_energy_flow",
+   "repo_id": 1451372728,
    "path": "."
   },
   "film_stasera": {
@@ -8676,6 +8681,349 @@
    },
    "changelog": {
     "en": "# Changelog\n\n## 0.6.1\n\n- A tile takes about half the layout memory it did (8000 in place of 16000), so more tiles fit on a screen. The\n  graph and the meter's cells are each drawn in one part instead of one part per bar and per cell; they look and\n  take taps as before. Nothing to do.\n- What the top bar and the card keep of a tile's prices now lies in the screen's large memory (PSRAM) where it has\n  one, not in the memory Wi-Fi shares.\n\n## 0.6.0\n\n- New options **Cheapest hours** (0 to 6) and **Cheapest hours as**: the graph marks the cheapest hours to come with\n  a dark stroke over their bars, each on its own or as the cheapest stretch in a row. The card names them in its day\n  row (\"Cheapest 02:00–05:00\"). Only known prices count, not the forecast. Off (0) until you set it.\n\n## 0.5.0\n\n- **Next 24 hours** and **Next 48 hours** now fill the hours after the known prices with Carnot's forecast from\n  Energi Data Service, in fainter bars, so the graph always reaches 24 or 48 hours ahead. Turn on the forecast\n  (Carnot) in the integration's options to get it; without it the graph ends where the prices end, as before.\n- The card's low and high still come from the known prices only.\n\n## 0.4.0\n\n- **Period** can now show only the hours to come: the next 24 or the next 48 hours from the hour of now, without the\n  hours that have passed. The next 48 go as far as the prices do (midnight tomorrow). On the card, the low and high\n  are those of the hours the graph shows.\n\n## 0.3.0\n\n- New option **Period**: today and tomorrow (48 hours, as before) or today only (24 hours). Nothing to do: tiles\n  keep showing both days until you change it.\n\n## 0.2.0\n\n- New option **Price per**: every quarter of an hour, or each hour as the average of its quarters. The price now,\n  the low, high, average and the graph follow it. Nothing to do: tiles keep showing quarters until you change it.\n\n## 0.1.0\n\n- First version: the electricity price now from an Energi Data Service sensor, in kr/kWh or øre/kWh, with a graph of\n  today and tomorrow on bigger tiles, a card and the price in the top bar.\n- Built on the Electricity price plugin by Heronimonimo (MIT).\n"
+   },
+   "image": "store.png"
+  },
+  {
+   "id": "energy_flow_plus",
+   "repo": "https://github.com/hahahngit/tess_energy_flow",
+   "repo_id": 1451372728,
+   "path": ".",
+   "label": "community",
+   "status": "ok",
+   "release": {
+    "version": "0.9.2",
+    "sha": "9e42adc885ba824b7aeefb9f8711ba91a3bb16c9",
+    "date": "2026-12-13",
+    "tag": "v0.9.2"
+   },
+   "manifest": {
+    "id": "energy_flow_plus",
+    "version": "0.9.2",
+    "api": "0.7",
+    "icon": "lightbulb",
+    "maintainer": "hahahnGit",
+    "license": "MIT",
+    "stage": "beta",
+    "topics": [
+     "energy"
+    ],
+    "requires": {
+     "esphome": "2026.6.2"
+    },
+    "boards": "any",
+    "flash_kb": 8,
+    "permissions": {
+     "read_entities": [
+      "{ef_solar}",
+      "{ef_inverter}",
+      "{ef_grid}",
+      "{ef_battery}",
+      "{ef_soc}",
+      "{ef_home}",
+      "{ef_wallbox}",
+      "{ef_storage2}"
+     ]
+    },
+    "inputs": [
+     {
+      "id": "ef_solar",
+      "kind": "entity",
+      "domains": [
+       "sensor"
+      ],
+      "scope": "screen",
+      "label": "in_solar"
+     },
+     {
+      "id": "ef_inverter",
+      "kind": "entity",
+      "domains": [
+       "sensor"
+      ],
+      "scope": "screen",
+      "label": "in_inverter",
+      "hint": "in_inverter_hint"
+     },
+     {
+      "id": "ef_grid",
+      "kind": "entity",
+      "domains": [
+       "sensor"
+      ],
+      "scope": "screen",
+      "label": "in_grid",
+      "hint": "in_grid_hint"
+     },
+     {
+      "id": "ef_battery",
+      "kind": "entity",
+      "domains": [
+       "sensor"
+      ],
+      "scope": "screen",
+      "label": "in_battery",
+      "hint": "in_battery_hint"
+     },
+     {
+      "id": "ef_soc",
+      "kind": "entity",
+      "domains": [
+       "sensor"
+      ],
+      "scope": "screen",
+      "label": "in_soc"
+     },
+     {
+      "id": "ef_home",
+      "kind": "entity",
+      "domains": [
+       "sensor"
+      ],
+      "scope": "screen",
+      "label": "in_home"
+     },
+     {
+      "id": "ef_wallbox",
+      "kind": "entity",
+      "domains": [
+       "sensor"
+      ],
+      "scope": "screen",
+      "label": "in_wallbox"
+     },
+     {
+      "id": "ef_storage2",
+      "kind": "entity",
+      "domains": [
+       "sensor"
+      ],
+      "scope": "screen",
+      "label": "in_storage2",
+      "hint": "in_storage2_hint"
+     }
+    ],
+    "tiles": [
+     {
+      "id": "flow",
+      "name": "tile_name",
+      "icon": "lightbulb",
+      "sizes": {
+       "min": "1x1",
+       "max": "4x3"
+      },
+      "memory": 9000,
+      "options": [
+       {
+        "id": "max_power",
+        "kind": "number",
+        "min": 500,
+        "max": 20000,
+        "step": 100,
+        "unit": "W",
+        "default": 2000,
+        "label": "opt_max_power",
+        "hint": "opt_max_power_hint"
+       },
+       {
+        "id": "invert_grid",
+        "kind": "toggle",
+        "default": true,
+        "label": "opt_invert_grid",
+        "hint": "opt_invert_grid_hint"
+       },
+       {
+        "id": "invert_battery",
+        "kind": "toggle",
+        "default": true,
+        "label": "opt_invert_battery",
+        "hint": "opt_invert_battery_hint"
+       },
+       {
+        "id": "invert_storage2",
+        "kind": "toggle",
+        "default": false,
+        "label": "opt_invert_storage2",
+        "hint": "opt_invert_storage2_hint"
+       },
+       {
+        "id": "label_pv",
+        "kind": "text",
+        "label": "opt_label_pv",
+        "hint": "opt_label_hint"
+       },
+       {
+        "id": "label_wallbox",
+        "kind": "text",
+        "label": "opt_label_wallbox",
+        "hint": "opt_label_hint"
+       },
+       {
+        "id": "label_grid",
+        "kind": "text",
+        "label": "opt_label_grid",
+        "hint": "opt_label_hint"
+       },
+       {
+        "id": "label_battery",
+        "kind": "text",
+        "label": "opt_label_battery",
+        "hint": "opt_label_battery_hint"
+       },
+       {
+        "id": "label_storage2",
+        "kind": "text",
+        "label": "opt_label_storage2",
+        "hint": "opt_label_hint"
+       },
+       {
+        "id": "home_calc",
+        "kind": "toggle",
+        "default": false,
+        "label": "opt_home_calc",
+        "hint": "opt_home_calc_hint"
+       },
+       {
+        "id": "dots",
+        "kind": "number",
+        "min": 1,
+        "max": 6,
+        "step": 1,
+        "unit": "",
+        "default": 2,
+        "label": "opt_dots",
+        "hint": "opt_dots_hint"
+       },
+       {
+        "id": "fps",
+        "kind": "number",
+        "min": 1,
+        "max": 4,
+        "step": 1,
+        "unit": "fps",
+        "default": 2,
+        "label": "opt_fps",
+        "hint": "opt_fps_hint"
+       }
+      ]
+     }
+    ]
+   },
+   "translations": {
+    "de": {
+     "_meta": {
+      "name": "Deutsch"
+     },
+     "screen": {
+      "solar": "PV",
+      "grid_import": "Netzbezug",
+      "grid_export": "Einspeisung",
+      "battery": "Batterie",
+      "home": "Haus",
+      "wallbox": "Wallbox",
+      "storage2": "Speicher2",
+      "decimal": ",",
+      "grid": "Netz"
+     },
+     "app": {
+      "name": "Energiefluss Plus",
+      "summary": "Solar, Netz, Batterie, Haus und Verbraucher mit animierten Flusspunkten, wie die power-flow-card-plus.",
+      "tile_name": "Energiefluss Plus",
+      "in_solar": "Sensor Solarleistung",
+      "in_grid": "Sensor Netzleistung",
+      "in_grid_hint": "Leistung in W. Welches Vorzeichen Einspeisung bedeutet, steht in den Optionen der Kachel.",
+      "in_battery": "Sensor Batterieleistung",
+      "in_battery_hint": "Lade-/Entladeleistung in W.",
+      "in_soc": "Sensor Batterieladung",
+      "in_home": "Sensor Hausverbrauch",
+      "in_wallbox": "Sensor Leistung Wallbox",
+      "in_storage2": "Sensor Leistung Speicher2",
+      "in_storage2_hint": "Leistung in W des zusätzlichen Speichers, unten rechts dargestellt.",
+      "opt_max_power": "Leistung für die schnellsten Punkte",
+      "opt_max_power_hint": "Ab dieser Leistung laufen die Punkte mit voller Geschwindigkeit.",
+      "opt_invert_grid": "Netzsensor: positiv = Einspeisung",
+      "opt_invert_grid_hint": "An, wenn dein Netzsensor beim Einspeisen einen positiven Wert zeigt (invert_state in der power-flow-card-plus).",
+      "opt_invert_battery": "Batteriesensor: positiv = Laden",
+      "opt_invert_battery_hint": "An, wenn dein Batteriesensor beim Laden einen positiven Wert zeigt (invert_state in der power-flow-card-plus).",
+      "opt_invert_storage2": "Speicher2: positiv = Entladen",
+      "opt_invert_storage2_hint": "Aus: Ein positiver Wert heißt, der Speicher2 nimmt Leistung aus dem Haus auf.",
+      "opt_fps": "Animationsschritte pro Sekunde",
+      "opt_fps_hint": "Die Punkte bewegen sich höchstens 4-mal pro Sekunde, weil der Bildschirm seinen Plugins nur alle 250 ms einen Takt gibt. Weniger Schritte schonen den Bildschirm.",
+      "opt_dots": "Punkte pro Linie",
+      "opt_dots_hint": "Wie viele Punkte auf jeder Linie laufen (1 bis 6). Mehr Punkte kosten Speicher und Geschwindigkeit.",
+      "opt_home_calc": "Haus aus Bilanz berechnen",
+      "opt_home_calc_hint": "An: Haus = Solar + Netzbezug + Batterieentladung - Speicher2 (Speicher2 zählt beim Laden als Verbrauch). Die Wallbox ist enthalten. Der Sensor Hausverbrauch wird dann nicht verwendet.",
+      "in_inverter": "Sensor Eingangsleistung Wechselrichter",
+      "in_inverter_hint": "Wird im PV-Kreis über dem Symbol angezeigt (Leistung in W).",
+      "opt_label_pv": "Beschriftung: PV-Kreis",
+      "opt_label_wallbox": "Beschriftung: Wallbox-Kreis",
+      "opt_label_grid": "Beschriftung: Netz-Kreis",
+      "opt_label_battery": "Beschriftung: Batterie-Kreis",
+      "opt_label_storage2": "Beschriftung: Speicher2-Kreis",
+      "opt_label_hint": "Bis zu 64 Zeichen. Leer: der Standardname.",
+      "opt_label_battery_hint": "Bis zu 64 Zeichen. Leer: der Standardname. {soc} wird durch den Ladezustand ersetzt, z. B. \"Batterie {soc}\" ergibt \"Batterie 8 %\" und ändert sich mit dem Ladezustand."
+     }
+    },
+    "en": {
+     "_meta": {
+      "name": "English"
+     },
+     "screen": {
+      "solar": "PV",
+      "grid_import": "Grid import",
+      "grid_export": "Feed-in",
+      "battery": "Battery",
+      "home": "Home",
+      "wallbox": "Wallbox",
+      "storage2": "Storage 2",
+      "decimal": ".",
+      "grid": "Grid"
+     },
+     "app": {
+      "name": "Energy flow plus",
+      "summary": "Solar, grid, battery, home and loads with animated flow dots, like power-flow-card-plus.",
+      "tile_name": "Energy flow plus",
+      "in_solar": "Solar power sensor",
+      "in_grid": "Grid power sensor",
+      "in_grid_hint": "Power in W. Which sign means feed-in is set in the tile's options.",
+      "in_battery": "Battery power sensor",
+      "in_battery_hint": "Charge/discharge power in W.",
+      "in_soc": "Battery state of charge sensor",
+      "in_home": "Home consumption sensor",
+      "in_wallbox": "Wallbox power sensor",
+      "in_storage2": "Storage 2 power sensor",
+      "in_storage2_hint": "Power in W of the extra storage or load drawn at the bottom right.",
+      "opt_max_power": "Power for the fastest dots",
+      "opt_max_power_hint": "At this power (and above) the dots run at full speed.",
+      "opt_invert_grid": "Grid sensor: positive = feed-in",
+      "opt_invert_grid_hint": "On when your grid sensor shows a positive value while you feed in (invert_state in power-flow-card-plus).",
+      "opt_invert_battery": "Battery sensor: positive = charging",
+      "opt_invert_battery_hint": "On when your battery sensor shows a positive value while it charges (invert_state in power-flow-card-plus).",
+      "opt_invert_storage2": "Storage 2: positive = discharging",
+      "opt_invert_storage2_hint": "Off: a positive value means storage 2 takes power from the house.",
+      "opt_fps": "Animation steps per second",
+      "opt_fps_hint": "The dots step at most 4 times a second, because the screen offers its plugins a beat every 250 ms. Fewer steps are easier on the screen.",
+      "opt_dots": "Dots per line",
+      "opt_dots_hint": "How many dots run along each line (1 to 6). More dots cost screen memory and speed.",
+      "opt_home_calc": "Calculate home from the balance",
+      "opt_home_calc_hint": "On: Home = solar + grid draw + battery discharge - Storage 2 (Storage 2 counts as consumption while charging). Includes the wallbox. The home sensor is then not used.",
+      "in_inverter": "Inverter input sensor",
+      "in_inverter_hint": "Shown above the symbol in the PV circle (power in W).",
+      "opt_label_pv": "Label: PV circle",
+      "opt_label_wallbox": "Label: wallbox circle",
+      "opt_label_grid": "Label: grid circle",
+      "opt_label_battery": "Label: battery circle",
+      "opt_label_storage2": "Label: Storage 2 circle",
+      "opt_label_hint": "Up to 64 characters. Empty: the standard name.",
+      "opt_label_battery_hint": "Up to 64 characters. Empty: the standard name. {soc} is replaced by the charge level, e.g. \"Battery {soc}\" gives \"Battery 8 %\" and follows the charge level."
+     }
+    }
+   },
+   "readme": {
+    "en": "# Energy flow plus\n\nAn animated energy flow tile for Tessera screens, in the style of Home Assistant's\n[power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus): circles with symbols for solar (PV), grid, home,\nbattery, wallbox and a second storage (Storage 2), joined by lines. Small dots run along every line that carries power, from\nthe source to the consumer; the more power, the faster they run. A line without flow stays grey and still.\n\n```\n   PV ------- Wallbox\n    |\n Grid --- Home --- Battery\n                     |\n                  Storage 2\n```\n\n## Set up\n\n1. Add the plugin to your screens in Tessera (or copy the folder to `/config/tessera-plugins/energy_flow_plus/` and press \"Build again\").\n2. Pick your sensors. All power sensors must report **W**, the battery charge level %. Only solar, grid and battery are needed\n   for a useful picture; leave the others on a sensor that does not exist and the circle shows `--`.\n\n   | Input | Meaning |\n   |---|---|\n   | Solar power sensor | total PV power, shown below the sun |\n   | Inverter input sensor | shown above the sun symbol |\n   | Grid power sensor | grid power |\n   | Battery power sensor | charge/discharge power |\n   | Battery state of charge sensor | charge level in % |\n   | Home consumption sensor | used when \"Calculate home from the balance\" is off |\n   | Wallbox power sensor | wallbox |\n   | Storage 2 power sensor | a second storage or load, bottom right |\n\n3. In Layout, place the tile \"Energy flow plus\" from the Plugins group. 3x2 cells or more looks best; smaller tiles show fewer rows\n   per circle, a 1x1 tile shows four lines of text.\n\n## Options of the tile\n\n| Option | What it does |\n|---|---|\n| Power for the fastest dots | from this power on the dots run at full speed |\n| Grid sensor: positive = feed-in | on if your grid sensor is positive while you feed in (like `invert_state` in power-flow-card-plus) |\n| Battery sensor: positive = charging | on if your battery sensor is positive while charging |\n| Storage 2: positive = discharging | off: a positive value means Storage 2 takes power from the house |\n| Label: PV, wallbox, grid, battery, Storage 2 | own name for each circle (empty = standard name) |\n| Calculate home from the balance | home = solar + grid draw + battery discharge - Storage 2 (wallbox included) |\n| Dots per line | 1 to 6 |\n| Animation steps per second | 1 to 4 |\n\nThe battery label can hold the placeholder `{soc}`, for example `Battery {soc}` shows `Battery 8 %` and follows the charge level.\nIn that case the top row of the battery circle stays empty.\n\n## Tested on\n\n- Waveshare 7 inch screen\n- Guition 4 inch screen\n\n## How it moves\n\nThe screen cannot run Lovelace cards. The plugin moves the dots itself, at most four times a second, so the animation is a few\nframes per second, not a smooth card animation. Fewer dots and fewer steps per second are easier on the screen.\n\n## Troubleshooting\n\nEvery 10 seconds the raw values of all sensors go to the screen log at DEBUG level (tag `energy_flow_plus`; set the log level to DEBUG to see them). Use it to find a swapped sensor or a\nwrong sign.\n\n## Privacy\n\nNothing leaves your home: the screen reads the chosen sensors from Home Assistant, the plugin uses no network.\n\n## License\n\nMIT\n"
+   },
+   "changelog": {
+    "en": "# Changelog\n\n## 0.9.2 - 2026-12-13\n- Fix: every line under a version in this changelog is a bullet now, so the store index check passes. No change to the plugin itself.\n\n## 0.9.1 - 2026-11-29\n- Changes requested by the Tessera store review. Nothing changes in how the tile looks or works.\n- Renamed to **Energy flow plus** (plugin and tile name in en.json, de.json and the README) so it no longer clashes with the listed Energy flow plugin.\n- The component is renamed so both plugins can be on one screen: folder `components/energy_flow_plus/`, namespace `esphome::energy_flow_plus`, class `EnergyFlowPlus`, key `energy_flow_plus:`, sensor ids `energy_flow_plus_*`, log tag `energy_flow_plus`.\n- Fix: the solar and grid symbols were missing, because two icon codepoints are not in Tessera's set. Now `solar-power` (0xF0A72) and `transmission-tower` (0xF0D3E).\n- English screens and editor are English now: \"Grid\" instead of \"Netz\", \"Storage 2\" instead of \"Speicher2\". German stays in de.json.\n- Store image is `store.png` in lower case and under 1024 KB, and its texts are English now.\n- README names the boards it was tested on (Waveshare 7 inch, Guition 4 inch).\n- The default sensors are names no real entity has, so a sensor that was not chosen shows `--` instead of a real, wrong value.\n- The raw sensor values go to the log at DEBUG instead of INFO (every 10 seconds, tag `energy_flow_plus`).\n- Tile memory raised from 6500 to 9000 bytes for the largest setting.\n- Version number and release tag are the same now (0.9.1). The earlier 0.9 beta had manifest version 0.8.1.\n\n## 0.8.1 - 2026-11-09\n- Ready for publishing: neutral example sensors as defaults, new README, maintainer set.\n\n## 0.8.0 - 2026-11-09\n- The second storage is called \"Speicher2\" everywhere (no product name). Its input is now ef_storage2 and its option invert_storage2: pick the sensor again after the update.\n\n## 0.7.1 - 2026-11-09\n- Fix: Tessera allows at most 12 options per tile. The toggle \"Animate the dots\" is removed (dots always run; 1 dot and 1 step per second is the gentlest setting).\n\n## 0.7.0 - 2026-11-09\n- New: the battery label can hold {soc}, e.g. \"Batterie {soc}\". It shows the charge level and changes with it. The top row of the circle stays empty then.\n\n## 0.6.1 - 2026-11-09\n- Fix: the battery charge level was missing on tiles too small for all rows. It is kept now; the power rows go first.\n\n## 0.6.0 - 2026-11-09\n- New text options: a label for the PV, wallbox, grid, battery and Speicher2 circle (empty = standard name).\n\n## 0.5.0 - 2026-11-09\n- New picture like power-flow-card-plus: circles with symbols for PV, grid, home, battery, wallbox and Speicher2, rectangular lines for every flow (sun to home, battery, grid; grid to home, battery; battery to home; home to wallbox, Speicher2).\n- New input: inverter input sensor (shown in the PV circle).\n- Small tiles show fewer rows per circle (symbol and one value, then the value alone).\n\n## 0.4.0 - 2026-11-09\n- New option **Calculate home from the balance**: home = solar + grid draw + battery discharge - Speicher2.\n\n## 0.3.2 - 2026-11-09\n- The raw values of all sensors go to the screen log every 10 seconds (tag energy_flow), to find a wrong or swapped sensor.\n\n## 0.3.1 - 2026-11-09\n- Fix: \"Home\" showed the grid value. The inputs have unique names now (ef_home, ef_grid, ...), so no placeholder can collide with another.\n\n## 0.3.0 - 2026-11-08\n- New in the inspector: **Dots per line** (1 to 6). Animation steps per second (1 to 4) stays.\n\n## 0.2.0 - 2026-11-08\n- The screen is spared: two dots per line instead of three, a dot moves only when its place changed, and the dots step at most twice a second by default.\n- New in the inspector: **Animation steps per second** (1 to 4).\n- A tile that is too small for the picture (1x1) now shows four lines of text: solar, home, grid and battery.\n- The tile can be placed from 1x1 up to 4x3 cells.\n\n## 0.1.0 - 2026-11-08\n- First version: an energy flow tile with solar, grid, battery, home, wallbox and a second storage, and dots that run along the lines.\n"
    },
    "image": "store.png"
   },
