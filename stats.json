@@ -137,7 +137,7 @@
    "likes": 26,
    "rating": 4.8,
    "ratings": 65,
-   "homes": 91
+   "homes": 92
   },
   "ov_departures": {
    "likes": 5,
@@ -173,7 +173,7 @@
    "likes": 9,
    "rating": 4.4,
    "ratings": 48,
-   "homes": 39
+   "homes": 41
   },
   "pollen": {
    "likes": 4,
@@ -197,7 +197,7 @@
    "likes": 1,
    "rating": null,
    "ratings": 1,
-   "homes": 10
+   "homes": 11
   },
   "pv_overview": {
    "likes": 2,
@@ -215,12 +215,12 @@
    "likes": 3,
    "rating": 3.3,
    "ratings": 3,
-   "homes": 11
+   "homes": 12
   },
   "screen_camera": {
    "likes": 29,
    "rating": 4.7,
-   "ratings": 122,
+   "ratings": 124,
    "homes": 115
   },
   "select_buttons": {
@@ -269,7 +269,7 @@
    "likes": 19,
    "rating": 4.6,
    "ratings": 60,
-   "homes": 69
+   "homes": 70
   },
   "timers": {
    "likes": 9,
