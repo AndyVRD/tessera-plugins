@@ -5,7 +5,7 @@
    "likes": 13,
    "rating": 4.6,
    "ratings": 46,
-   "homes": 44
+   "homes": 45
   },
   "av_wall_panel_controls": {
    "likes": 3,
@@ -17,7 +17,7 @@
    "likes": 0,
    "rating": null,
    "ratings": 0,
-   "homes": 2
+   "homes": 3
   },
   "bt_proxy": {
    "likes": 3,
@@ -28,7 +28,7 @@
   "buienradar": {
    "likes": 12,
    "rating": 4.1,
-   "ratings": 49,
+   "ratings": 50,
    "homes": 45
   },
   "cinema": {
@@ -76,7 +76,7 @@
   "electricity_price": {
    "likes": 9,
    "rating": 4.6,
-   "ratings": 22,
+   "ratings": 23,
    "homes": 23
   },
   "energidata_price": {
@@ -98,7 +98,7 @@
    "homes": 0
   },
   "flip_clock": {
-   "likes": 47,
+   "likes": 48,
    "rating": 4.6,
    "ratings": 200,
    "homes": 113
@@ -136,8 +136,8 @@
   "ora": {
    "likes": 26,
    "rating": 4.8,
-   "ratings": 65,
-   "homes": 92
+   "ratings": 66,
+   "homes": 93
   },
   "ov_departures": {
    "likes": 5,
@@ -167,7 +167,7 @@
    "likes": 5,
    "rating": 4.7,
    "ratings": 21,
-   "homes": 32
+   "homes": 33
   },
   "plane_radar": {
    "likes": 9,
@@ -184,14 +184,14 @@
   "pomodoro": {
    "likes": 1,
    "rating": null,
-   "ratings": 0,
-   "homes": 0
+   "ratings": 1,
+   "homes": 1
   },
   "power_origin": {
    "likes": 0,
    "rating": null,
    "ratings": 0,
-   "homes": 6
+   "homes": 7
   },
   "printer_monitor": {
    "likes": 1,
@@ -215,12 +215,12 @@
    "likes": 3,
    "rating": 3.3,
    "ratings": 3,
-   "homes": 13
+   "homes": 14
   },
   "screen_camera": {
    "likes": 29,
    "rating": 4.7,
-   "ratings": 125,
+   "ratings": 127,
    "homes": 116
   },
   "select_buttons": {
@@ -233,7 +233,7 @@
    "likes": 17,
    "rating": 4.7,
    "ratings": 83,
-   "homes": 84
+   "homes": 85
   },
   "sweden_public_transport": {
    "likes": 1,
@@ -256,7 +256,7 @@
   "tap_sound": {
    "likes": 3,
    "rating": 4.2,
-   "ratings": 25,
+   "ratings": 26,
    "homes": 29
   },
   "textline": {
@@ -269,13 +269,13 @@
    "likes": 19,
    "rating": 4.6,
    "ratings": 60,
-   "homes": 71
+   "homes": 72
   },
   "timers": {
    "likes": 9,
    "rating": 4.6,
    "ratings": 53,
-   "homes": 60
+   "homes": 61
   },
   "toothbrush": {
    "likes": 5,
@@ -304,7 +304,7 @@
   "waste_collection": {
    "likes": 23,
    "rating": 4.6,
-   "ratings": 95,
+   "ratings": 96,
    "homes": 67
   },
   "waste_overview": {
@@ -329,13 +329,13 @@
    "likes": 13,
    "rating": 4.6,
    "ratings": 38,
-   "homes": 28
+   "homes": 29
   },
   "world_clock": {
    "likes": 4,
    "rating": 4.7,
    "ratings": 30,
-   "homes": 24
+   "homes": 25
   }
  }
 }
