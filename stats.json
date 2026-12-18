@@ -11,7 +11,7 @@
    "likes": 3,
    "rating": 4.8,
    "ratings": 8,
-   "homes": 27
+   "homes": 26
   },
   "birthdays": {
    "likes": 0,
@@ -64,8 +64,8 @@
   "custom_card": {
    "likes": 41,
    "rating": 4.7,
-   "ratings": 151,
-   "homes": 119
+   "ratings": 152,
+   "homes": 118
   },
   "dwd_rain": {
    "likes": 7,
@@ -100,7 +100,7 @@
   "flip_clock": {
    "likes": 49,
    "rating": 4.6,
-   "ratings": 203,
+   "ratings": 204,
    "homes": 117
   },
   "guition_relays": {
@@ -167,12 +167,12 @@
    "likes": 5,
    "rating": 4.7,
    "ratings": 21,
-   "homes": 33
+   "homes": 32
   },
   "plane_radar": {
    "likes": 9,
    "rating": 4.4,
-   "ratings": 50,
+   "ratings": 51,
    "homes": 42
   },
   "pollen": {
@@ -203,7 +203,7 @@
    "likes": 2,
    "rating": null,
    "ratings": 1,
-   "homes": 12
+   "homes": 13
   },
   "radio": {
    "likes": 3,
@@ -269,7 +269,7 @@
    "likes": 19,
    "rating": 4.6,
    "ratings": 60,
-   "homes": 73
+   "homes": 72
   },
   "timers": {
    "likes": 10,
@@ -293,7 +293,7 @@
    "likes": 5,
    "rating": 4.8,
    "ratings": 15,
-   "homes": 25
+   "homes": 24
   },
   "voice_assist": {
    "likes": 23,
