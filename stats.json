@@ -64,14 +64,14 @@
   "custom_card": {
    "likes": 41,
    "rating": 4.7,
-   "ratings": 148,
+   "ratings": 149,
    "homes": 119
   },
   "dwd_rain": {
    "likes": 7,
-   "rating": 4.3,
-   "ratings": 47,
-   "homes": 34
+   "rating": 4.2,
+   "ratings": 48,
+   "homes": 35
   },
   "electricity_price": {
    "likes": 9,
@@ -137,7 +137,7 @@
    "likes": 26,
    "rating": 4.8,
    "ratings": 67,
-   "homes": 94
+   "homes": 95
   },
   "ov_departures": {
    "likes": 5,
@@ -304,8 +304,8 @@
   "waste_collection": {
    "likes": 24,
    "rating": 4.6,
-   "ratings": 97,
-   "homes": 67
+   "ratings": 98,
+   "homes": 68
   },
   "waste_overview": {
    "likes": 11,
