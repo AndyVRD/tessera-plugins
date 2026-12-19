@@ -4,7 +4,7 @@
   "air_quality": {
    "likes": 14,
    "rating": 4.6,
-   "ratings": 46,
+   "ratings": 47,
    "homes": 48
   },
   "av_wall_panel_controls": {
@@ -29,7 +29,7 @@
    "likes": 12,
    "rating": 4.1,
    "ratings": 56,
-   "homes": 45
+   "homes": 47
   },
   "cinema": {
    "likes": 2,
@@ -65,7 +65,7 @@
    "likes": 41,
    "rating": 4.7,
    "ratings": 153,
-   "homes": 121
+   "homes": 123
   },
   "dwd_rain": {
    "likes": 8,
@@ -100,13 +100,13 @@
   "flip_clock": {
    "likes": 50,
    "rating": 4.6,
-   "ratings": 208,
-   "homes": 117
+   "ratings": 209,
+   "homes": 118
   },
   "guition_relays": {
    "likes": 11,
    "rating": 5,
-   "ratings": 57,
+   "ratings": 58,
    "homes": 35
   },
   "ha_task_list": {
@@ -131,13 +131,13 @@
    "likes": 9,
    "rating": 4.5,
    "ratings": 24,
-   "homes": 35
+   "homes": 36
   },
   "ora": {
    "likes": 26,
    "rating": 4.8,
    "ratings": 70,
-   "homes": 97
+   "homes": 99
   },
   "ov_departures": {
    "likes": 5,
@@ -146,7 +146,7 @@
    "homes": 5
   },
   "pentair_pool": {
-   "likes": 0,
+   "likes": 1,
    "rating": null,
    "ratings": 0,
    "homes": 2
@@ -172,7 +172,7 @@
   "plane_radar": {
    "likes": 10,
    "rating": 4.4,
-   "ratings": 53,
+   "ratings": 54,
    "homes": 42
   },
   "pollen": {
@@ -206,9 +206,9 @@
    "homes": 15
   },
   "radio": {
-   "likes": 3,
-   "rating": null,
-   "ratings": 2,
+   "likes": 4,
+   "rating": 5,
+   "ratings": 3,
    "homes": 12
   },
   "scmt": {
@@ -218,16 +218,16 @@
    "homes": 16
   },
   "screen_camera": {
-   "likes": 29,
+   "likes": 30,
    "rating": 4.7,
-   "ratings": 133,
+   "ratings": 135,
    "homes": 122
   },
   "select_buttons": {
    "likes": 5,
    "rating": 4.6,
    "ratings": 8,
-   "homes": 33
+   "homes": 32
   },
   "status_tile": {
    "likes": 17,
@@ -242,7 +242,7 @@
    "homes": 1
   },
   "swiss_departures": {
-   "likes": 4,
+   "likes": 5,
    "rating": 5,
    "ratings": 4,
    "homes": 2
@@ -257,19 +257,19 @@
    "likes": 3,
    "rating": 4.2,
    "ratings": 28,
-   "homes": 31
+   "homes": 32
   },
   "textline": {
    "likes": 0,
    "rating": null,
    "ratings": 0,
-   "homes": 4
+   "homes": 3
   },
   "thermo_dial": {
    "likes": 19,
    "rating": 4.6,
    "ratings": 61,
-   "homes": 73
+   "homes": 74
   },
   "timers": {
    "likes": 11,
@@ -284,9 +284,9 @@
    "homes": 10
   },
   "utility_stats": {
-   "likes": 0,
+   "likes": 1,
    "rating": null,
-   "ratings": 1,
+   "ratings": 2,
    "homes": 3
   },
   "vinyl_deck": {
