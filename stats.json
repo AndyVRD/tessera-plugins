@@ -5,7 +5,7 @@
    "likes": 13,
    "rating": 4.6,
    "ratings": 46,
-   "homes": 45
+   "homes": 46
   },
   "av_wall_panel_controls": {
    "likes": 3,
@@ -47,7 +47,7 @@
    "likes": 1,
    "rating": null,
    "ratings": 1,
-   "homes": 9
+   "homes": 10
   },
   "creality": {
    "likes": 1,
@@ -100,13 +100,13 @@
   "flip_clock": {
    "likes": 49,
    "rating": 4.6,
-   "ratings": 204,
+   "ratings": 206,
    "homes": 117
   },
   "guition_relays": {
    "likes": 11,
    "rating": 5,
-   "ratings": 56,
+   "ratings": 57,
    "homes": 35
   },
   "ha_task_list": {
@@ -172,7 +172,7 @@
   "plane_radar": {
    "likes": 9,
    "rating": 4.4,
-   "ratings": 51,
+   "ratings": 52,
    "homes": 42
   },
   "pollen": {
@@ -221,7 +221,7 @@
    "likes": 29,
    "rating": 4.7,
    "ratings": 130,
-   "homes": 118
+   "homes": 120
   },
   "select_buttons": {
    "likes": 5,
@@ -268,8 +268,8 @@
   "thermo_dial": {
    "likes": 19,
    "rating": 4.6,
-   "ratings": 60,
-   "homes": 72
+   "ratings": 61,
+   "homes": 73
   },
   "timers": {
    "likes": 10,
