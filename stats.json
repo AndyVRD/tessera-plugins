@@ -65,7 +65,7 @@
    "likes": 41,
    "rating": 4.7,
    "ratings": 152,
-   "homes": 118
+   "homes": 119
   },
   "dwd_rain": {
    "likes": 7,
@@ -95,7 +95,7 @@
    "likes": 1,
    "rating": null,
    "ratings": 0,
-   "homes": 0
+   "homes": 1
   },
   "flip_clock": {
    "likes": 49,
@@ -149,7 +149,7 @@
    "likes": 0,
    "rating": null,
    "ratings": 0,
-   "homes": 1
+   "homes": 2
   },
   "photo_clock": {
    "likes": 2,
@@ -172,8 +172,8 @@
   "plane_radar": {
    "likes": 9,
    "rating": 4.4,
-   "ratings": 52,
-   "homes": 42
+   "ratings": 53,
+   "homes": 43
   },
   "pollen": {
    "likes": 4,
@@ -215,13 +215,13 @@
    "likes": 3,
    "rating": 3.3,
    "ratings": 3,
-   "homes": 14
+   "homes": 15
   },
   "screen_camera": {
    "likes": 29,
    "rating": 4.7,
-   "ratings": 130,
-   "homes": 120
+   "ratings": 131,
+   "homes": 121
   },
   "select_buttons": {
    "likes": 5,
@@ -257,19 +257,19 @@
    "likes": 3,
    "rating": 4.2,
    "ratings": 27,
-   "homes": 29
+   "homes": 30
   },
   "textline": {
    "likes": 0,
    "rating": null,
    "ratings": 0,
-   "homes": 3
+   "homes": 4
   },
   "thermo_dial": {
    "likes": 19,
    "rating": 4.6,
    "ratings": 61,
-   "homes": 73
+   "homes": 74
   },
   "timers": {
    "likes": 10,
@@ -298,8 +298,8 @@
   "voice_assist": {
    "likes": 23,
    "rating": 4.5,
-   "ratings": 71,
-   "homes": 66
+   "ratings": 72,
+   "homes": 68
   },
   "waste_collection": {
    "likes": 24,
