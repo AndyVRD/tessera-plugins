@@ -8,7 +8,7 @@
    "homes": 48
   },
   "av_wall_panel_controls": {
-   "likes": 3,
+   "likes": 4,
    "rating": 4.8,
    "ratings": 8,
    "homes": 26
@@ -100,13 +100,13 @@
   "flip_clock": {
    "likes": 50,
    "rating": 4.6,
-   "ratings": 211,
+   "ratings": 212,
    "homes": 118
   },
   "guition_relays": {
    "likes": 11,
    "rating": 5,
-   "ratings": 58,
+   "ratings": 59,
    "homes": 35
   },
   "ha_task_list": {
@@ -200,7 +200,7 @@
    "homes": 11
   },
   "pv_overview": {
-   "likes": 3,
+   "likes": 4,
    "rating": 4.7,
    "ratings": 3,
    "homes": 15
@@ -218,7 +218,7 @@
    "homes": 16
   },
   "screen_camera": {
-   "likes": 30,
+   "likes": 31,
    "rating": 4.7,
    "ratings": 135,
    "homes": 122
@@ -227,7 +227,7 @@
    "likes": 5,
    "rating": 4.6,
    "ratings": 8,
-   "homes": 31
+   "homes": 30
   },
   "status_tile": {
    "likes": 17,
@@ -266,13 +266,13 @@
    "homes": 3
   },
   "thermo_dial": {
-   "likes": 19,
+   "likes": 20,
    "rating": 4.6,
-   "ratings": 61,
+   "ratings": 62,
    "homes": 74
   },
   "timers": {
-   "likes": 11,
+   "likes": 12,
    "rating": 4.6,
    "ratings": 54,
    "homes": 63
@@ -304,7 +304,7 @@
   "waste_collection": {
    "likes": 24,
    "rating": 4.6,
-   "ratings": 98,
+   "ratings": 99,
    "homes": 68
   },
   "waste_overview": {
@@ -314,7 +314,7 @@
    "homes": 37
   },
   "waze_traveltime": {
-   "likes": 7,
+   "likes": 8,
    "rating": 4.5,
    "ratings": 11,
    "homes": 14
@@ -326,7 +326,7 @@
    "homes": 5
   },
   "wifi_qr": {
-   "likes": 13,
+   "likes": 14,
    "rating": 4.6,
    "ratings": 39,
    "homes": 29
